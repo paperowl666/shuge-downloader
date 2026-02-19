@@ -1,0 +1,23 @@
+node_modules/
+dist/
+data/
+downloads/
+
+# Debug/test files
+debug_page.html
+debug_html_dump.js
+meng_liang_lu.html
+homepage.html
+new_homepage.html
+collections_page.html
+item_page.html
+page2.html
+test_scraper.mjs
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

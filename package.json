@@ -1,0 +1,23 @@
+{
+  "name": "shuge-downloader",
+  "version": "1.0.0",
+  "description": "Auto-download newly published works from shuge.org",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"node server.js\" \"vite\"",
+    "server": "node server.js",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "concurrently": "^9.1.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "node-fetch": "^2.7.0",
+    "xml2js": "^0.6.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.0",
+    "vite": "^6.1.0"
+  }
+}
